@@ -5,11 +5,6 @@
 [![alpha](https://img.shields.io/badge/openstyles%20-%20stylus-28FCFC.svg?style=popout&logoColor=28FCFC&labelColor=323232&logo=github)](https://github.com/openstyles/stylus)
 <br>
 
-# Themes:
-<p align="center">
- <a href="https://github.com/MyCodeIsntWorking/Lichess.org/tree/main/Stylus/Themes"><img src="https://raw.githubusercontent.com/MyCodeIsntWorking/Lichess.org/main/Stylus/Themes/sources/images/screenshots/themes.png" /></a>
-</p>
-
 # Pieces:
 <p align="center">
  <a href="https://github.com/MyCodeIsntWorking/Lichess.org/tree/main/Stylus/Pieces"><img src="https://raw.githubusercontent.com/MyCodeIsntWorking/Lichess.org/main/Stylus/Pieces/sources/screenshots/pieces.png" /></a>
